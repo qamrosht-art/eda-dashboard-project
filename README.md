@@ -1,6 +1,6 @@
 # Seoul Bike Share
 Exploratory Data Analysis • Interactive Streamlit dashboard
-
+**Live Dashboard:** https://eda-dashboard-project-43mgnvxoklkyjxvvvwypv.streamlit.app
 When should Seoul prepare for higher bike use? Explore hourly rental counts alongside weather, time of day and season. This is an offline historical analysis. No account, API key or internet connection is needed after installation.
 
 ## Run locally
